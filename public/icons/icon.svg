@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3ABEFF"/>
+      <stop offset="100%" style="stop-color:#2EC4B6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#gradient)"/>
+  <g fill="white">
+    <!-- Water drop -->
+    <path d="M256 120c-8 0-15 4-19 10l-72 108c-24 36-32 78-24 118 12 60 64 106 126 106s114-46 126-106c8-40 0-82-24-118l-72-108c-4-6-11-10-19-10h-22zm11 36l60 90c18 27 24 60 18 90-9 45-48 80-89 80s-80-35-89-80c-6-30 0-63 18-90l60-90h22z"/>
+    <!-- Heart cross -->
+    <path d="M256 240c-22 0-40 18-40 40v28h-28c-6 0-12 6-12 12v24c0 6 6 12 12 12h28v28c0 6 6 12 12 12h24c6 0 12-6 12-12v-28h28c6 0 12-6 12-12v-24c0-6-6-12-12-12h-28v-28c0-22-18-40-40-40h8z" opacity="0.9"/>
+  </g>
+</svg>

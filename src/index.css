@@ -1,0 +1,447 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* HydroMedi Wellness Theme - New Color Palette */
+    --background: 220 30% 98%;
+    --foreground: 222 47% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 20%;
+
+    /* Blueberry Blue Primary */
+    --primary: 222 79% 61%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Lavender Purple Secondary */
+    --secondary: 269 78% 64%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Cloud Blue Muted */
+    --muted: 203 88% 93%;
+    --muted-foreground: 222 30% 40%;
+
+    /* Health Green Accent */
+    --accent: 153 71% 44%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Soft borders */
+    --border: 220 20% 90%;
+    --input: 220 20% 90%;
+    --ring: 222 79% 61%;
+
+    --radius: 1rem;
+
+    /* Custom wellness colors */
+    --blueberry: 222 79% 61%;
+    --lavender: 269 78% 64%;
+    --cloud-blue: 203 88% 93%;
+    --soft-purple: 274 100% 96%;
+    --health-green: 153 71% 44%;
+    --gold: 39 91% 55%;
+    --slate-dark: 222 47% 20%;
+    --wellness-gray: 220 25% 96%;
+    
+    /* Period tracker specific colors (unchanged) */
+    --period-pink: 330 80% 65%;
+    --period-rose: 340 75% 55%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(222 79% 61%) 0%, hsl(269 78% 64%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(203 88% 93%) 0%, hsl(274 100% 96%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(220 30% 98%) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(222 79% 61% / 0.08) 0%, hsl(269 78% 64% / 0.05) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(153 71% 44%) 0%, hsl(39 91% 55%) 100%);
+    
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(222 79% 61% / 0.15);
+    --shadow-card: 0 8px 32px -8px hsl(222 47% 20% / 0.08);
+    --shadow-button: 0 4px 16px -4px hsl(222 79% 61% / 0.4);
+    --shadow-glow: 0 0 30px -5px hsl(269 78% 64% / 0.3);
+    
+    /* Sidebar */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 222 30% 30%;
+    --sidebar-primary: 222 79% 61%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 203 88% 93%;
+    --sidebar-accent-foreground: 222 47% 20%;
+    --sidebar-border: 220 20% 90%;
+    --sidebar-ring: 222 79% 61%;
+  }
+
+  .dark {
+    --background: 222 40% 8%;
+    --foreground: 220 30% 98%;
+
+    --card: 222 35% 12%;
+    --card-foreground: 220 30% 98%;
+
+    --popover: 222 35% 12%;
+    --popover-foreground: 220 30% 98%;
+
+    --primary: 222 79% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 269 78% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 222 30% 18%;
+    --muted-foreground: 220 20% 65%;
+
+    --accent: 153 71% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 63% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 30% 20%;
+    --input: 222 30% 20%;
+    --ring: 222 79% 65%;
+
+    --blueberry: 222 79% 65%;
+    --lavender: 269 78% 60%;
+    --cloud-blue: 222 40% 20%;
+    --soft-purple: 269 50% 18%;
+    --health-green: 153 71% 50%;
+    --gold: 39 91% 55%;
+    --slate-dark: 220 30% 98%;
+    --wellness-gray: 222 30% 18%;
+    
+    --period-pink: 330 80% 60%;
+    --period-rose: 340 75% 50%;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(222 79% 55%) 0%, hsl(269 78% 55%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(222 40% 15%) 0%, hsl(269 50% 15%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(222 35% 14%) 0%, hsl(222 35% 10%) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(222 79% 65% / 0.12) 0%, hsl(269 78% 64% / 0.08) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(153 71% 45%) 0%, hsl(39 91% 50%) 100%);
+    
+    --shadow-soft: 0 4px 20px -4px hsl(0 0% 0% / 0.3);
+    --shadow-card: 0 8px 32px -8px hsl(0 0% 0% / 0.4);
+    --shadow-button: 0 4px 16px -4px hsl(222 79% 65% / 0.3);
+    --shadow-glow: 0 0 30px -5px hsl(269 78% 64% / 0.4);
+
+    --sidebar-background: 222 35% 10%;
+    --sidebar-foreground: 220 30% 98%;
+    --sidebar-primary: 222 79% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 30% 18%;
+    --sidebar-accent-foreground: 220 30% 98%;
+    --sidebar-border: 222 30% 20%;
+    --sidebar-ring: 222 79% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+  
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+  
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+  
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  
+  .shadow-button {
+    box-shadow: var(--shadow-button);
+  }
+  
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .glass {
+    @apply bg-white/80 dark:bg-card/80 backdrop-blur-xl;
+  }
+  
+  .glass-strong {
+    @apply bg-white/90 dark:bg-card/90 backdrop-blur-2xl;
+  }
+  
+  /* Hide scrollbar but keep functionality */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Safe area padding for mobile */
+  .safe-bottom {
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+  
+  .safe-top {
+    padding-top: max(1rem, env(safe-area-inset-top));
+  }
+  
+  /* Micro interaction utilities */
+  .hover-lift {
+    @apply transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg;
+  }
+  
+  .hover-glow {
+    @apply transition-all duration-300 ease-out hover:shadow-glow;
+  }
+  
+  .tap-scale {
+    @apply transition-transform duration-150 active:scale-95;
+  }
+  
+  .btn-bounce {
+    @apply transition-all duration-200 ease-out hover:scale-105 active:scale-95;
+  }
+}
+
+/* Custom animations */
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes water-wave {
+  0% {
+    transform: translateX(0) translateY(0);
+  }
+  50% {
+    transform: translateX(-25%) translateY(-5px);
+  }
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+@keyframes gradient-shift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes blob {
+  0%, 100% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    transform: rotate(0deg);
+  }
+  50% {
+    border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+    transform: rotate(180deg);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes bounce-subtle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-water-wave {
+  animation: water-wave 3s ease-in-out infinite;
+}
+
+.animate-gradient-shift {
+  background-size: 200% 200%;
+  animation: gradient-shift 8s ease infinite;
+}
+
+.animate-blob {
+  animation: blob 8s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--muted)) 0%,
+    hsl(var(--card)) 50%,
+    hsl(var(--muted)) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+
+.animate-bounce-subtle {
+  animation: bounce-subtle 2s ease-in-out infinite;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.5s ease-out forwards;
+}
+
+.animate-scale-pulse {
+  animation: scale-pulse 3s ease-in-out infinite;
+}
+
+/* Animated Background Patterns */
+.bg-animated-gradient {
+  background: linear-gradient(
+    -45deg,
+    hsl(var(--primary) / 0.1),
+    hsl(var(--secondary) / 0.1),
+    hsl(var(--accent) / 0.05),
+    hsl(var(--primary) / 0.1)
+  );
+  background-size: 400% 400%;
+  animation: gradient-shift 15s ease infinite;
+}
+
+.bg-animated-mesh {
+  background: 
+    radial-gradient(at 40% 20%, hsl(var(--primary) / 0.15) 0px, transparent 50%),
+    radial-gradient(at 80% 0%, hsl(var(--secondary) / 0.12) 0px, transparent 50%),
+    radial-gradient(at 0% 50%, hsl(var(--accent) / 0.1) 0px, transparent 50%),
+    radial-gradient(at 80% 50%, hsl(var(--primary) / 0.08) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, hsl(var(--secondary) / 0.1) 0px, transparent 50%);
+}
+
+.bg-dots-pattern {
+  background-image: radial-gradient(hsl(var(--primary) / 0.15) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.bg-grid-pattern {
+  background-image: 
+    linear-gradient(hsl(var(--border) / 0.5) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--border) / 0.5) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Floating orbs for backgrounds */
+.floating-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.orb-primary {
+  background: hsl(var(--primary) / 0.3);
+  animation: float 6s ease-in-out infinite;
+}
+
+.orb-secondary {
+  background: hsl(var(--secondary) / 0.3);
+  animation: float 8s ease-in-out infinite reverse;
+}
+
+.orb-accent {
+  background: hsl(var(--accent) / 0.2);
+  animation: float 7s ease-in-out infinite;
+  animation-delay: -2s;
+}

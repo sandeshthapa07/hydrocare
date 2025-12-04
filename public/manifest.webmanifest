@@ -1,0 +1,30 @@
+{
+  "name": "HydroMedi Reminder",
+  "short_name": "HydroMedi",
+  "description": "Complete health companion app for medication management, hydration tracking, vitals monitoring, and wellness insights.",
+  "theme_color": "#3ABEFF",
+  "background_color": "#F8FAFC",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["health", "medical", "lifestyle"]
+}
